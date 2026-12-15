@@ -1,0 +1,27 @@
+2.0.1:	Plugin is now MediaPortal 1.2.0 compatible
+
+2.0:	Stop Current Player before starting playback
+
+1.9: 	Added "AutoPlay on Home" - Playback starts, when returning to Home / Basic Home
+		Added "AutoPlay on Inactivity" - Playback starts after n-secs of inactivity on ANY screen
+		"Load from Folder" can now be mapped to a Remote button as well
+		Different actions can be assigned to the various AutoPlay functions
+
+1.8: 	Added "AutoPlay on startup" and "Autoplay on Resume"
+		Added Tooltips to the various controls
+		"Same Artist" option, assigned to a Remote Button, clears playlist land oads songs from the curently played artist
+		"Same Album" option, assigned to a Remote Button, clears playlist and loads all songs from the currently played album
+		When the Playlist textbox is empty in numeric button definition, then the currently loaded playlist is used. This can be used to shuffle the currently loaded playlist over and over.
+
+1.7: 	When selecting Random songs, the minimum rating can be specified. e.g. Only select random songs with rating > 3.
+
+1.6: 	Added option "Play the current playlist" as an action for "Play" button
+		Added option to get random songs on numeric buttons. Use it if you have the play button assigned to any other action
+
+1.5: 	Added Shuffle Albums option, changed TextBoxes to NumericUpDowns 
+
+1.4: 	Some Remotes, like Hauppage, are sending KEY_PRESSED actionsinstead of REMOTE_x actions fornumber keys pressed. Added supported forthose  
+
+1.3.1:  Fixed a bug, where the Jump To action was executed on every action, e.g. Mouse Move 
+
+1.0: 	Initial version

@@ -26,5 +26,8 @@ msbuild OneButtonMusic/OneButtonMusic.csproj /t:Rebuild /p:Configuration=Release
 * builds against MediaPortal 1.39 (Release) with 0 errors
 * process plugin starts in the x64 and x86 MediaPortal 1.39 test clients
 * package passes release preflight and portable client start smoke test
+* startup autoplay functional fixture passes in the x64 and x86 clients
+  (`autoplayonstart=yes`, `autoplayonstartparm=load folder`: folder scan logs
+  `OneButtonMusic: Added 2 songs from folder <path>` for two WAV fixtures)
 
 Origin and licence: see `NOTICE.md`.
